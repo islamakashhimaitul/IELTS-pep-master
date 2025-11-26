@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Writing Task 1 Practice – IELTS MasterPrep</title>
+  <meta name="description" content="IELTS MasterPrep Writing Task 1 page – structures, vocabulary, and chart description practice with AI feedback hooks." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS Writing Task 1 Practice – IELTS MasterPrep" />
+  <meta property="og:description" content="IELTS MasterPrep Writing Task 1 page – structures, vocabulary, and chart description practice with AI feedback hooks." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Skill 3 – Writing Task 1</p>
+        <h1>Writing Task 1: describing charts, graphs, maps & processes</h1>
+        <p class="section-intro">
+          In Task 1 you need to write at least 150 words. Academic candidates describe visual data, while General
+          Training candidates write a letter.
+        </p>
+
+        <div class="section-resources">
+          Lessons and band 9 samples:&nbsp;
+          <a href="https://ieltsliz.com/ielts-writing-task-1-lessons-and-tips/" target="_blank" rel="noopener">IELTS Liz – Writing Task 1</a>
+        </div>
+
+        <div class="layout-split">
+          <article class="card">
+            <h3>Academic vs General</h3>
+            <ul>
+              <li><strong>Academic:</strong> charts, tables, maps, and processes.</li>
+              <li><strong>General Training:</strong> informal, semi-formal, or formal letters.</li>
+            </ul>
+            <h3>Basic structure (Academic)</h3>
+            <ul>
+              <li><strong>Introduction:</strong> paraphrase the question.</li>
+              <li><strong>Overview:</strong> describe the main trends, highest/lowest values.</li>
+              <li><strong>Details paragraph 1:</strong> describe 1–2 key groups of data.</li>
+              <li><strong>Details paragraph 2:</strong> compare and contrast with numbers.</li>
+            </ul>
+            <h3>Describing trends</h3>
+            <ul>
+              <li>Use verbs: <em>increase, rise, grow, fall, decline, remain stable</em>.</li>
+              <li>Use adverbs/adjectives: <em>slightly, gradually, sharply, significantly</em>.</li>
+              <li>Use time phrases: <em>between 2000 and 2010, over the 10-year period</em>.</li>
+            </ul>
+            <h3>Useful vocabulary</h3>
+            <ul>
+              <li><em>There was a significant increase in…</em></li>
+              <li><em>The figure peaked at…</em></li>
+              <li><em>By contrast, the percentage of X remained stable.</em></li>
+            </ul>
+          </article>
+
+          <aside>
+            <div class="practice-block" aria-label="Writing Task 1 practice">
+              <h4>Task 1 practice – describe a simple chart</h4>
+              <p style="font-size: 0.82rem; margin-bottom: 0.4rem;">
+                Imagine a bar chart showing the number of students who chose <strong>Science</strong>,
+                <strong>Business</strong> and <strong>Art</strong> in one school. Science = 80, Business = 60, Art = 40.
+              </p>
+              <label for="wt1-answer">Write 2–3 sentences describing the main trends:</label>
+              <textarea id="wt1-answer" class="practice-textarea" placeholder="Summarise the main features and make comparisons where relevant."></textarea>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkWT1Answer()">Check Answer</button>
+                <button class="btn btn-outline" onclick="handleAIFeedback('wt1-answer', 'IELTS Writing Task 1', 'wt1-feedback')">Get AI Feedback</button>
+              </div>
+              <div id="wt1-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

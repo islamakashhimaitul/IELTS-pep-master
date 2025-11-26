@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Writing Task 2 Practice – IELTS MasterPrep</title>
+  <meta name="description" content="IELTS MasterPrep Writing Task 2 page – essay types, templates, full practice with word counter and AI feedback hooks." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS Writing Task 2 Practice – IELTS MasterPrep" />
+  <meta property="og:description" content="IELTS MasterPrep Writing Task 2 page – essay types, templates, full practice with word counter and AI feedback hooks." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Skill 4 – Writing Task 2</p>
+        <h1>Writing Task 2: essays, templates & full practice</h1>
+        <p class="section-intro">
+          Task 2 is worth more marks than Task 1. You must write at least 250 words and present a clear opinion
+          with examples and explanations.
+        </p>
+
+        <div class="section-resources">
+          High-level tips and sample essays:&nbsp;
+          <a href="https://ieltsliz.com/ielts-writing-task-2/" target="_blank" rel="noopener">IELTS Liz – Writing Task 2</a>
+        </div>
+
+        <div class="layout-split">
+          <article class="card">
+            <h3>Common essay types</h3>
+            <ul>
+              <li><strong>Opinion (agree/disagree)</strong></li>
+              <li><strong>Discussion (both views)</strong></li>
+              <li><strong>Problem & solution</strong></li>
+              <li><strong>Advantages & disadvantages</strong></li>
+              <li><strong>Mixed types</strong> (opinion + discussion)</li>
+            </ul>
+            <h3>Band 9-style template (opinion)</h3>
+            <ul>
+              <li><strong>Introduction:</strong> paraphrase question + clear opinion.</li>
+              <li><strong>Body 1:</strong> first main reason with example.</li>
+              <li><strong>Body 2:</strong> second main reason with example.</li>
+              <li><strong>Conclusion:</strong> summarise and repeat opinion.</li>
+            </ul>
+            <h3>Useful vocabulary</h3>
+            <ul>
+              <li><em>It is widely believed that…</em></li>
+              <li><em>From my perspective, I firmly agree that…</em></li>
+              <li><em>One clear example of this is…</em></li>
+              <li><em>In conclusion, it can be seen that…</em></li>
+            </ul>
+          </article>
+
+          <aside>
+            <div class="practice-block" aria-label="Writing Task 2 practice">
+              <h4>Full essay practice – with word counter</h4>
+              <p style="font-size: 0.82rem; margin-bottom: 0.4rem;">
+                <strong>Question:</strong> The internet has dramatically reduced the need for physical stores and
+                libraries. To what extent do you agree or disagree?
+              </p>
+              <label for="wt2-answer">Write at least 250 words:</label>
+              <textarea id="wt2-answer" class="practice-textarea" oninput="updateWordCount()" placeholder="Plan quickly, then write your introduction, two body paragraphs, and conclusion."></textarea>
+              <div class="word-counter">Word count: <span id="wt2-count">0</span> (Target: 250+ words)</div>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkWT2Answer()">Check Answer (length & structure)</button>
+                <button class="btn btn-outline" onclick="handleAIFeedback('wt2-answer', 'IELTS Writing Task 2', 'wt2-feedback')">Get AI Feedback</button>
+              </div>
+              <div id="wt2-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS MasterPrep – Full Preparation Guide</title>
+  <meta name="description" content="IELTS MasterPrep – a complete, student-friendly IELTS preparation website with separate pages for Listening, Reading, Writing, Speaking, Vocabulary, videos, and exam simulation." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS MasterPrep – Full Preparation Guide" />
+  <meta property="og:description" content="IELTS MasterPrep – a complete, student-friendly IELTS preparation website with separate pages for Listening, Reading, Writing, Speaking, Vocabulary, videos, and exam simulation." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="section-kicker">IELTS preparation, made simple</p>
+          <h1>Practice-focused IELTS guide for Listening, Reading, Writing & Speaking.</h1>
+          <p>
+            IELTS MasterPrep gives you clear strategies, short daily tasks, and interactive practice
+            activities – all in one place. Connect it with your own AI backend to get instant feedback on
+            writing, speaking, and vocabulary.
+          </p>
+          <div class="pill-row">
+            <span class="pill">✔ Beginner–Advanced students</span>
+            <span class="pill">✔ Academic & General Training</span>
+            <span class="pill">✔ Fits 1, 3, or 6-month plans</span>
+          </div>
+          <div class="hero-cta">
+            <button class="btn" onclick="goToListening()">Start Practicing Now</button>
+            <a class="btn btn-outline" href="#study-plan">View Study Plans</a>
+          </div>
+          <div class="hero-metas">
+            <span><strong>4 skills</strong> – Listening, Reading, Writing, Speaking</span>
+            <span><strong>+ Vocabulary</strong> & full exam simulation</span>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="IELTS overview">
+          <h2>What is IELTS?</h2>
+          <p>
+            IELTS (International English Language Testing System) measures your ability to communicate in
+            English for study, work, or migration.
+          </p>
+          <div class="hero-grid">
+            <div class="hero-chip">
+              <strong>Listening</strong><br />
+              4 sections, 40 questions, ~30 minutes.
+            </div>
+            <div class="hero-chip">
+              <strong>Reading</strong><br />
+              Academic / General passages, 40 questions.
+            </div>
+            <div class="hero-chip">
+              <strong>Writing</strong><br />
+              Task 1 + Task 2 essays (60 minutes total).
+            </div>
+            <div class="hero-chip">
+              <strong>Speaking</strong><br />
+              11–14 minute face-to-face interview.
+            </div>
+          </div>
+
+          <h3 style="margin-top: 0.95rem; font-size: 0.95rem;">Band score overview</h3>
+          <table class="band-table" aria-label="IELTS band score overview">
+            <thead>
+              <tr>
+                <th>Band</th>
+                <th>Level</th>
+                <th>Description (short)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge-band">9</span></td>
+                <td>Expert user</td>
+                <td>Fully operational command of English.</td>
+              </tr>
+              <tr>
+                <td><span class="badge-band">7</span></td>
+                <td>Good user</td>
+                <td>Generally effective, occasional inaccuracy.</td>
+              </tr>
+              <tr>
+                <td><span class="badge-band">6</span></td>
+                <td>Competent user</td>
+                <td>Can use complex language, but with mistakes.</td>
+              </tr>
+              <tr>
+                <td><span class="badge-band">5</span></td>
+                <td>Modest user</td>
+                <td>Partial command, coping in most situations.</td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
+      </section>
+
+      <section id="study-plan">
+        <p class="section-kicker">Study plans</p>
+        <h2>1, 3, and 6-month IELTS study plans</h2>
+        <p class="section-intro">
+          Choose the plan that matches your exam date and schedule. Each plan balances the four skills and
+          vocabulary. Use the daily calendar below or print/save it as a PDF.
+        </p>
+        <div class="study-plan-grid">
+          <article class="card study-plan-card">
+            <span class="tag">Fast track</span>
+            <h3>1-month plan</h3>
+            <p>Best if your exam is very soon and you already have a basic English level.</p>
+            <ul>
+              <li><strong>Weekdays:</strong> 1 hour (15m Listening, 15m Reading, 15m Writing, 15m Speaking).</li>
+              <li><strong>Weekends:</strong> 2–3 hours full practice test.</li>
+              <li>Focus on <strong>weakest skill</strong> every night.</li>
+            </ul>
+            <span class="badge">Target: Band 6–7</span>
+          </article>
+          <article class="card study-plan-card">
+            <span class="tag">Balanced</span>
+            <h3>3-month plan</h3>
+            <p>Ideal for most students who want steady improvement.</p>
+            <ul>
+              <li><strong>Mon–Fri:</strong> 45–60 minutes focused on one main skill per day.</li>
+              <li><strong>Sat:</strong> mixed skill practice + vocabulary review.</li>
+              <li><strong>Sun:</strong> mini mock test (2 skills each week).</li>
+            </ul>
+            <span class="badge">Target: Band 6.5–7.5</span>
+          </article>
+          <article class="card study-plan-card">
+            <span class="tag">Slow & steady</span>
+            <h3>6-month plan</h3>
+            <p>Great for building from lower levels and building strong habits.</p>
+            <ul>
+              <li>First 2 months: grammar & core vocabulary + easy Listening/Reading.</li>
+              <li>Middle 2 months: Writing & Speaking templates, task practice.</li>
+              <li>Last 2 months: timed exam simulation every week.</li>
+            </ul>
+            <span class="badge">Target: Band 7–8+</span>
+          </article>
+        </div>
+        <div class="download-row">
+          <button class="btn btn-outline" onclick="window.print()">Download / Print Study Calendar (PDF)</button>
+          <small style="color: var(--text-muted);">Tip: Use your browser’s “Save as PDF” after clicking this button.</small>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

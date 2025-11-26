@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Vocabulary Practice – IELTS MasterPrep</title>
+  <meta name="description" content="IELTS MasterPrep Vocabulary page – topic lists, connectors, quizzes, and sentence feedback hooks." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS Vocabulary Practice – IELTS MasterPrep" />
+  <meta property="og:description" content="IELTS MasterPrep Vocabulary page – topic lists, connectors, quizzes, and sentence feedback hooks." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Skill 6 – Vocabulary</p>
+        <h1>Topic-based vocabulary, collocations & quick quizzes</h1>
+        <p class="section-intro">
+          Strong vocabulary helps you in all four skills. Focus on common IELTS topics and natural expressions,
+          not just rare words.
+        </p>
+
+        <div class="section-resources">
+          Vocabulary lessons and topic lists:&nbsp;
+          <a href="https://ieltsliz.com/vocabulary/" target="_blank" rel="noopener">IELTS Liz – Vocabulary</a>
+        </div>
+
+        <div class="layout-split">
+          <article class="card">
+            <h3>Topic-based vocabulary</h3>
+            <ul>
+              <li><strong>Education:</strong> curriculum, tuition fees, higher education, vocational training.</li>
+              <li><strong>Environment:</strong> climate change, renewable energy, carbon footprint.</li>
+              <li><strong>Technology:</strong> social media, digital devices, automation.</li>
+              <li><strong>Health:</strong> balanced diet, sedentary lifestyle, mental well-being.</li>
+            </ul>
+            <h3>Useful connectors</h3>
+            <ul>
+              <li><em>Firstly, secondly, finally</em></li>
+              <li><em>However, on the other hand</em></li>
+              <li><em>As a result, therefore, consequently</em></li>
+              <li><em>For example, for instance</em></li>
+            </ul>
+            <h3>Printable lists</h3>
+            <p>
+              Create your own vocabulary notebook or flashcards. Group words by topic and add example sentences.
+              Review a few pages every day.
+            </p>
+          </article>
+
+          <aside>
+            <div class="practice-block" aria-label="Vocabulary quiz">
+              <h4>Vocabulary quiz – choose the best synonym</h4>
+              <p style="font-size: 0.82rem; margin-bottom: 0.4rem;">
+                Which word is the best synonym for <strong>important</strong> in formal writing?
+              </p>
+              <div style="font-size: 0.82rem;">
+                <label><input type="radio" name="vocab-mcq" value="A" /> big</label><br />
+                <label><input type="radio" name="vocab-mcq" value="B" /> vital</label><br />
+                <label><input type="radio" name="vocab-mcq" value="C" /> nice</label>
+              </div>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkVocabMCQ()">Check Answer</button>
+              </div>
+              <div id="vocab-mcq-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+
+            <div class="practice-block" style="margin-top: 0.9rem;" aria-label="Vocabulary sentence feedback">
+              <h4>Write your own sentence</h4>
+              <label for="vocab-sentence">Use the phrase <em>renewable energy</em> in a sentence:</label>
+              <textarea id="vocab-sentence" class="practice-textarea" placeholder="Type your sentence here..."></textarea>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkVocabSentence()">Check Sentence (basic)</button>
+                <button class="btn btn-outline" onclick="handleAIFeedback('vocab-sentence', 'IELTS Vocabulary sentence', 'vocab-feedback')">Get AI Feedback</button>
+              </div>
+              <div id="vocab-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

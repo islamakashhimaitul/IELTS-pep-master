@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Reading Practice – IELTS MasterPrep</title>
+  <meta name="description" content="IELTS MasterPrep Reading page – skimming and scanning techniques, T/F/NG rules, mini tests, and AI feedback hooks." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS Reading Practice – IELTS MasterPrep" />
+  <meta property="og:description" content="IELTS MasterPrep Reading page – skimming and scanning techniques, T/F/NG rules, mini tests, and AI feedback hooks." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Skill 2 – Reading</p>
+        <h1>IELTS Reading: skimming, scanning & test techniques</h1>
+        <p class="section-intro">
+          The Reading test checks how well you understand long texts from books, newspapers, and magazines.
+          You need to manage time carefully and answer 40 questions in 60 minutes.
+        </p>
+
+        <div class="section-resources">
+          Detailed lessons and tips:&nbsp;
+          <a href="https://ieltsliz.com/ielts-reading-lessons-information-and-tips/" target="_blank" rel="noopener">IELTS Liz – Reading</a>
+        </div>
+
+        <div class="layout-split">
+          <article class="card">
+            <h3>Core techniques</h3>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.2rem;">Skimming</h4>
+            <p>
+              Quickly read the text to understand the general idea. Look at the title, first and last sentences
+              of paragraphs, and repeated keywords.
+            </p>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.2rem;">Scanning</h4>
+            <p>
+              Move your eyes quickly to find specific information such as numbers, names, and dates. Do not read
+              every word.
+            </p>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.2rem;">True / False / Not Given (T/F/NG)</h4>
+            <ul>
+              <li><strong>True:</strong> the statement fully matches the passage.</li>
+              <li><strong>False:</strong> the passage clearly says the opposite.</li>
+              <li><strong>Not Given:</strong> the passage does not give enough information.</li>
+            </ul>
+            <h4 style="font-size: 0.9rem; margin-bottom: 0.2rem;">Matching headings</h4>
+            <ul>
+              <li>Underline the topic sentence of each paragraph.</li>
+              <li>Ignore examples and explanations first, focus on main idea.</li>
+              <li>Eliminate headings that clearly do not fit.</li>
+            </ul>
+          </article>
+
+          <aside>
+            <div class="practice-block" aria-label="Reading mini test">
+              <h4>Mini reading test – MCQ + summary</h4>
+              <p style="font-size: 0.82rem; margin-bottom: 0.4rem;">
+                Read the short paragraph and choose one answer.
+              </p>
+              <p class="highlight-note">
+                Many students prefer to study in short, focused sessions rather than long hours without breaks.
+                Research shows that taking a 5-minute break after every 25 minutes of study helps concentration and
+                memory.
+              </p>
+              <p style="font-size: 0.82rem; margin: 0.5rem 0 0.3rem;">What is the main idea?</p>
+              <div style="font-size: 0.82rem;">
+                <label><input type="radio" name="reading-mcq" value="A" /> Students should study for many hours.</label><br />
+                <label><input type="radio" name="reading-mcq" value="B" /> Short study sessions with breaks improve concentration.</label><br />
+                <label><input type="radio" name="reading-mcq" value="C" /> Research is difficult for most students.</label>
+              </div>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkReadingMCQ()">Check Answer</button>
+              </div>
+
+              <label for="reading-summary">Write a 1–2 sentence summary of the paragraph:</label>
+              <textarea id="reading-summary" class="practice-textarea" placeholder="Type your summary here..."></textarea>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="handleAIFeedback('reading-summary', 'IELTS Reading summary', 'reading-feedback')">Get AI Feedback</button>
+              </div>
+              <div id="reading-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

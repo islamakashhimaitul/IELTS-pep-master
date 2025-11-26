@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – IELTS MasterPrep</title>
+  <meta name="description" content="Contact IELTS MasterPrep – front-end demo contact form and backend connection guidance." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="Contact – IELTS MasterPrep" />
+  <meta property="og:description" content="Contact IELTS MasterPrep – front-end demo contact form and backend connection guidance." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Contact</p>
+        <h1>Ask questions or send feedback</h1>
+        <p class="section-intro">
+          Use this form to send questions, report issues, or suggest new practice ideas. On your own server, you
+          can connect this form to email or to a simple backend endpoint.
+        </p>
+
+        <div class="contact-grid">
+          <form class="card" onsubmit="handleContactSubmit(event)">
+            <label>
+              Name
+              <input class="contact-input" type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input class="contact-input" type="email" name="email" placeholder="you@example.com" required />
+            </label>
+            <label>
+              Message
+              <textarea class="contact-textarea" name="message" placeholder="What can we help you with?" required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message (demo)</button>
+            <div id="contact-feedback" class="practice-feedback">This demo does not send real emails.</div>
+          </form>
+          <aside class="card contact-meta">
+            <h3 style="margin-top: 0; font-size: 1rem;">How to connect this site to your backend</h3>
+            <ol style="padding-left: 1.1rem;">
+              <li>Deploy a Google Cloud Function or other server endpoint.</li>
+              <li>Accept <code>POST</code> requests with JSON (e.g., <code>{ '{' } name, email, message { '}' }</code>).</li>
+              <li>In this project, replace <code>FEEDBACK_API_URL</code> and your contact endpoint URL in <code>main.js</code>.</li>
+            </ol>
+            <p style="margin-top: 0.6rem;">
+              <strong>Important:</strong> Do <em>not</em> put your API key inside any HTML or JS file in this folder.
+              Keep all secret keys on the server only.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>

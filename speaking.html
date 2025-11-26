@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IELTS Speaking Practice – IELTS MasterPrep</title>
+  <meta name="description" content="IELTS MasterPrep Speaking page – exam format, fluency tips, and Part 2 practice with AI feedback hooks." />
+  <meta name="keywords" content="IELTS, IELTS preparation, IELTS tips, IELTS listening, IELTS reading, IELTS writing, IELTS speaking, band 9, IELTS practice, IELTS study plan, IELTS vocabulary" />
+  <meta name="author" content="IELTS MasterPrep" />
+  <meta property="og:title" content="IELTS Speaking Practice – IELTS MasterPrep" />
+  <meta property="og:description" content="IELTS MasterPrep Speaking page – exam format, fluency tips, and Part 2 practice with AI feedback hooks." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body data-theme="light">
+  <header>
+    <nav class="nav">
+      <div class="brand">
+        <div class="brand-icon">IM</div>
+        <div>
+          <div><a href="index.html">IELTS MasterPrep</a></div>
+          <div style="font-size: 0.78rem; color: var(--text-muted);">Full Preparation Guide</div>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="listening.html">Listening</a>
+        <a href="reading.html">Reading</a>
+        <a href="writing-task-1.html">Writing 1</a>
+        <a href="writing-task-2.html">Writing 2</a>
+        <a href="speaking.html">Speaking</a>
+        <a href="vocabulary.html">Vocabulary</a>
+        <a href="videos.html">Videos</a>
+        <a href="exam-sim.html">Exam Sim</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="btn-ghost" id="themeToggle" aria-label="Toggle light/dark mode">🌞</button>
+        <button class="btn btn-outline" onclick="goToListening()">Start Practicing</button>
+      </div>
+    </nav>
+  </header>
+  <div class="page-shell">
+    <main>
+
+      <section>
+        <p class="section-kicker">Skill 5 – Speaking</p>
+        <h1>IELTS Speaking: confidence, fluency & topic practice</h1>
+        <p class="section-intro">
+          The Speaking test is a face-to-face interview with an examiner. It has three parts and lasts 11–14
+          minutes.
+        </p>
+
+        <div class="section-resources">
+          Essential tips and sample answers:&nbsp;
+          <a href="https://ieltsliz.com/ielts-speaking-free-lessons-essential-tips/" target="_blank" rel="noopener">IELTS Liz – Speaking</a>
+        </div>
+
+        <div class="layout-split">
+          <article class="card">
+            <h3>Parts of the Speaking test</h3>
+            <ul>
+              <li><strong>Part 1 – Introduction & questions (4–5 mins):</strong> simple questions about your life.</li>
+              <li><strong>Part 2 – Long turn (3–4 mins):</strong> speak for 1–2 minutes about a topic card.</li>
+              <li><strong>Part 3 – Discussion (4–5 mins):</strong> more complex questions related to Part 2.</li>
+            </ul>
+            <h3>Fluency & pronunciation tips</h3>
+            <ul>
+              <li>Speak in full sentences, not single words.</li>
+              <li>Use fillers like “Well, to be honest…” instead of silence.</li>
+              <li>Record yourself and listen for pronunciation and speed.</li>
+            </ul>
+            <h3>Daily speaking routine</h3>
+            <ul>
+              <li>2–3 minutes: answer easy Part 1 questions (e.g., hobbies, hometown).</li>
+              <li>5 minutes: talk about one Part 2 topic while recording yourself.</li>
+              <li>5 minutes: listen back, write down better vocabulary and phrases.</li>
+            </ul>
+          </article>
+
+          <aside>
+            <div class="practice-block" aria-label="Speaking practice">
+              <h4>Speaking practice – Part 2 topic</h4>
+              <p style="font-size: 0.82rem; margin-bottom: 0.4rem;">
+                <strong>Task:</strong> Describe a book that you enjoyed reading. You should say what it is about,
+                when you read it, why you decided to read it, and explain why you enjoyed it.
+              </p>
+              <label for="speaking-notes">Write key words or bullet points (not full sentences):</label>
+              <textarea id="speaking-notes" class="practice-textarea" placeholder="Example: title, characters, main idea, why you liked it..."></textarea>
+              <div class="practice-actions">
+                <button class="btn btn-outline" onclick="checkSpeakingNotes()">Check Notes</button>
+                <button class="btn btn-outline" onclick="handleAIFeedback('speaking-notes', 'IELTS Speaking Part 2 notes', 'speaking-feedback')">Get AI Feedback</button>
+              </div>
+              <div id="speaking-feedback" class="practice-feedback">Your result will appear here.</div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+    <footer>
+      <div>IELTS MasterPrep – Full Preparation Guide</div>
+      <div>Front-end only demo. Connect your own Google Cloud Function or backend for AI feedback.</div>
+    </footer>
+  </div>
+</body>
+</html>
